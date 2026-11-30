@@ -2,8 +2,7 @@ import React, { createContext, useEffect, useState } from "react";
 import { useNavigate } from 'react-router-dom'
 
 export const StoreContext = createContext(null);
-const API = "http://localhost:5000/api";
-
+const API = `${import.meta.env.VITE_API_URL}/api`
 
 export const StoreContextProvider = (props) => {
   const navigate = useNavigate()
