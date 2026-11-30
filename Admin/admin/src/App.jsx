@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Routes, Route, Navigate } from 'react-router-dom'
 import Sidebar from './components/Sidebar'
 import Login from './pages/Login'
-import AddFood from './pages/Addfood'
+import AddFood from './pages/AddFood'
 import FoodList from './pages/FoodList'
 import Orders from './pages/Orders'
 
