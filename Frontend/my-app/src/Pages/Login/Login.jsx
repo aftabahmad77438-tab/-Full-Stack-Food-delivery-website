@@ -3,8 +3,7 @@ import './Login.css'
 import { useNavigate } from 'react-router-dom'
 import { StoreContext } from '../../Context/Storecontext' // adjust path
 
-const API = 'http://localhost:5000'
-
+const API = `${import.meta.env.VITE_API_URL}/api`
 const Login = () => {
   const [state, setState] = useState('Sign Up') // 'Sign Up' | 'Login'
   const [formData, setFormData] = useState({ name: '', email: '', password: '' })
