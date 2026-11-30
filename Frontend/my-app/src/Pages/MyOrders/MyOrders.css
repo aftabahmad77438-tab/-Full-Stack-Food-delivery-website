@@ -1,0 +1,17 @@
+.myorders { max-width: 700px; margin: 40px auto; padding: 0 16px; }
+.myorders h2 { color: #ff5a1f; margin-bottom: 20px; }
+.myorders-msg { text-align: center; margin: 80px 0; }
+
+.myorder-card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; box-shadow: 0 4px 14px rgba(0,0,0,0.08); display: flex; flex-direction: column; gap: 10px; }
+.myorder-head { display: flex; justify-content: space-between; align-items: center; font-size: 14px; }
+.myorder-card ul { list-style: none; border-top: 1px solid #eee; border-bottom: 1px solid #eee; padding: 8px 0; }
+.myorder-card li { display: flex; justify-content: space-between; padding: 3px 0; }
+.myorder-foot { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; }
+.myorder-card button { align-self: flex-start; padding: 6px 12px; border: none; border-radius: 8px; background: #ff5a1f; color: #fff; cursor: pointer; }
+
+.ostatus { padding: 4px 10px; border-radius: 20px; font-weight: 600; font-size: 13px; }
+.ostatus.pending { background: #fef3c7; }
+.ostatus.preparing { background: #dbeafe; }
+.ostatus.out-for-delivery { background: #ede9fe; }
+.ostatus.delivered { background: #dcfce7; }
+.ostatus.cancelled { background: #fee2e2; }

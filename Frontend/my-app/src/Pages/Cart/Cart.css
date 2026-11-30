@@ -1,0 +1,133 @@
+:root {
+    --brand: #ff5a1f;
+    --brand-dark: #e04a12;
+    --dark: #1f2937;
+    --soft: #fff4ee;
+    --line: #f1d9cc;
+    --text: #374151;
+}
+
+.carttitle {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 40px;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    background-color: var(--dark);
+    color: #fff;
+}
+
+.cart {
+    margin-top: 40px;
+    margin-bottom: 200px;
+    color: var(--text);
+}
+
+.carttitle p {
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 10px;
+}
+
+.object {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    justify-content: space-around;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+    border-bottom: 1px solid var(--line);
+    transition: background-color 0.2s ease;
+}
+
+.object:hover {
+    background-color: var(--soft);
+}
+
+.photo {
+    width: 65px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.total {
+    margin-top: 100px;
+    border: 2px solid var(--line);
+    margin-left: 30%;
+    width: 40%;
+    border-radius: 30px;
+    background-color: #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.total h2 {
+    margin: 20px;
+    padding: 10px;
+    text-transform: capitalize;
+    color: var(--brand);
+    font-size: 30px;
+}
+
+.subtotal {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    margin: 10px;
+    background-color: var(--soft);
+    color: var(--dark);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.delivery {
+    display: flex;
+    background-color: var(--soft);
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    margin: 10px;
+    color: var(--dark);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.totalall {
+    color: #fff;
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--brand);
+    align-items: center;
+    gap: 10px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: 600;
+    margin-bottom: 50px;
+}
+
+.tbt {
+    width: 150px;
+    height: 50px;
+    padding: 5px;
+    background-color: var(--brand);
+    color: #fff;
+    border: none;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.tbt:hover {
+    background-color: var(--brand-dark);
+    transform: scale(1.02);
+}
