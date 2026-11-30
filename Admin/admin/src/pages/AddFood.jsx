@@ -1,7 +1,6 @@
 import { useState } from 'react'
 
-const API = 'http://localhost:5000/api'
-
+const API = `${import.meta.env.VITE_API_URL}/api`
 const AddFood = ({ token }) => {
   const [image, setImage] = useState(null)
   const [data, setData] = useState({ name: '', description: '', price: '', category: 'Burger' })
